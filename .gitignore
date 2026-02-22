@@ -22,10 +22,12 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
-/node-scripts
+#/node-scripts
+/node-secret-scripts
 /app/Console/Commands
 /config/mappings.php
 /storage/app/private
 /venv
+/app/Console/Commands/secret
 google-chrome-stable_current_amd64.deb
 chromedriver-linux64.zip
