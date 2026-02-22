@@ -5,6 +5,7 @@
 ![Docker](https://img.shields.io/badge/Docker-Sail-2496ED?logo=docker)
 ![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=node.js&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
+<!--
 ++++++++++
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-FF2D20?style=for-the-badge&logo=laravel)
 ![PHP](https://img.shields.io/badge/PHP-8.4+-777BB4?style=for-the-badge&logo=php)
@@ -12,7 +13,7 @@
 
 ![Node.js](https://img.shields.io/badge/Node.js-18+-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
+-->
 > Данный проект развивает идеи моего первого 
 > репозитория, [![E-commerce analytics platform (2024-2025 гг.)]](https://github.com/Valsym/analytics),
 > фокусируясь на сборе и анализе цен конкурентов. 
